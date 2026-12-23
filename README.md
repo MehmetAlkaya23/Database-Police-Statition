@@ -40,5 +40,4 @@ python3 vehichles.py
 ## What I'd improve next
 
 - Create the tables from Python so each script runs on a fresh machine.
-- Use `?` placeholders in `officers.py`, as the other two files already do, and look officers up by badge number.
 - Keep all three tables in one database file and add a small command-line menu.
